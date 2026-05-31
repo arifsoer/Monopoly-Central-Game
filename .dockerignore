@@ -1,0 +1,19 @@
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.metadata
+.packages
+build/
+ios/
+android/
+windows/
+linux/
+macos/
+test/
+*.iml
+.idea/
+.git/
+.gitignore
+Dockerfile
+deploy.sh
+# nginx.conf

@@ -1,0 +1,16 @@
+# This file specifies files that should NOT be uploaded to Google Cloud Build.
+# We override .gitignore here to make sure lib/firebase_options.dart is uploaded.
+
+.git
+.gitignore
+.dart_tool/
+.pub-cache/
+.pub/
+build/
+android/
+ios/
+test/
+*.iml
+.idea/
+deploy.sh
+# We explicitly do NOT ignore lib/firebase_options.dart so it gets built on Cloud Build.
